@@ -1,2 +1,8 @@
 The Smart Sleeve is designed for patients with blood pressure and heart issues. It continuously monitors the heart rate, blood pressure, and body temperature and sends this data on the application. It also alerts other family members in case of heart attacks. 
 It helps targetted patients to monitor using the mobile application.
+
+# **Persona:**
+
+![Persona](https://drive.google.com/open?id=1ILEAcJdGZG4ivwDcgE_55VVmStV8NVh8)
+
+# **Prototype:**
