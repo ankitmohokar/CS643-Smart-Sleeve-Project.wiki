@@ -1,8 +1,8 @@
 # **Team:**
-Ankit Mohokar
-Gayatri Pisal
-Manjusha Jagtap
-Akshata Basrur
+Ankit Mohokar <br />
+Gayatri Pisal <br />
+Manjusha Jagtap <br />
+Akshata Basrur <br />
 Pinak Honmode
 
 
