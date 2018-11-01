@@ -5,7 +5,7 @@ Manjusha Jagtap <br />
 Akshata Basrur <br />
 Pinak Honmode
 
-
+# **Project**
 
 The Smart Sleeve is designed for patients with blood pressure and heart issues. It continuously monitors the heart rate, blood pressure, and body temperature and sends this data on the application. It also alerts other family members in case of heart attacks. 
 It helps targeted patients to monitor using the mobile application.
