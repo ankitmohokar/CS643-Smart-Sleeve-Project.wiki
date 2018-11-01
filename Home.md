@@ -1,4 +1,4 @@
-# # **Welcome to Smart Sleeve Wiki**
+# **Welcome to Smart Sleeve Wiki**
 # **Team:**
 Ankit Mohokar <br />
 Gayatri Pisal <br />
