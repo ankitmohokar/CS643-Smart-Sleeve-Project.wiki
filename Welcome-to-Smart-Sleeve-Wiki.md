@@ -8,3 +8,8 @@ It helps targeted patients to monitor using the mobile application.
 # **Prototype:**
 
 <a href = "https://drive.google.com/open?id=1eUuELcJUFBlSbPkfoGPsQNahG-M4cZfJ" > Prototype </a>
+
+# **References:**
+<a href= "http://nevonprojects.com/iot-patient-health-monitoring-project/"> Reference -IOT Patient Health Monitoring Project </a>
+<a href= "https://ieeexplore.ieee.org/document/8079564"> Reference 2 </a>
+<a href= ""> Reference 3 </a>
