@@ -3,6 +3,6 @@ It helps targetted patients to monitor using the mobile application.
 
 # **Persona:**
 
-![Persona](https://drive.google.com/open?id=1ILEAcJdGZG4ivwDcgE_55VVmStV8NVh8)
+<a href= "https://drive.google.com/open?id=1ILEAcJdGZG4ivwDcgE_55VVmStV8NVh8"> Persona </a>
 
 # **Prototype:**
