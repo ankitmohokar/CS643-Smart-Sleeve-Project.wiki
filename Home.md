@@ -24,6 +24,9 @@ It helps targeted patients to monitor using the mobile application.
 
 <a href = "https://drive.google.com/open?id=1LF4FM8ABi3IKuXgUrj5m3PR14ur9J6GC"> Presentation </a>
 
+# **List of Materials:**
+<a href = "https://drive.google.com/file/d/1ooG7Q0Dnw3XTCXFAfBi6UV8A5FKao_0I/view?usp=sharing"> List of Materials </a>
+
 # **References: IOT Patient Health Monitoring Project**
 <a href= "http://nevonprojects.com/iot-patient-health-monitoring-project/"> Reference 1 </a><br>
 <a href= "https://ieeexplore.ieee.org/document/8079564"> Reference 2 </a><br>
