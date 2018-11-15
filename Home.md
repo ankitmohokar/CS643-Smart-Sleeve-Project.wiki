@@ -24,6 +24,10 @@ It helps targeted patients to monitor using the mobile application.
 
 <a href = "https://drive.google.com/open?id=1LF4FM8ABi3IKuXgUrj5m3PR14ur9J6GC"> Presentation </a>
 
+# **Poster:**
+
+<a href = "https://drive.google.com/file/d/1lXD5XNyLBWCeb_t045ELDAQCtIBj4yGy/view?usp=sharing"> Poster </a>
+
 # **List of Materials:**
 <a href = "https://drive.google.com/file/d/1ooG7Q0Dnw3XTCXFAfBi6UV8A5FKao_0I/view?usp=sharing"> List of Materials </a>
 
