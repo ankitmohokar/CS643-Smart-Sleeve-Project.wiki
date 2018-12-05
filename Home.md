@@ -22,7 +22,7 @@ It helps targeted patients to monitor using the mobile application.
 
 # **Presentation:**
 
-<a href = "https://drive.google.com/open?id=1LF4FM8ABi3IKuXgUrj5m3PR14ur9J6GC"> Presentation </a>
+<a href = "https://drive.google.com/file/d/1ZDusGnWp-5cPmkDrqWKDc9oqhdQE-QNv/view?usp=sharing"> Presentation </a>
 
 # **Poster:**
 
